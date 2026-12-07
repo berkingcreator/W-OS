@@ -1,6 +1,6 @@
 # WOS 0.0.1 Beta Final (x86_64)
 
-
+[./WOS_0.0.1_Beta_Final_Release_x64/VirtualBox_WOS_0.0.1_Beta_Final_07_12_2026_19_23_36.png]
 
 **WOS 0.0.1 Beta Final**, sıfırdan **64-bit x86_64 Assembly (NASM)** ve **freestanding C** ile geliştirilmiş, kendi pencere yöneticisine, RAM dosya sistemine (RAMFS), asenkron TCP/HTTP ağ yığınına ve grafiksel masaüstüne sahip bağımsız bir hobi işletim sistemidir.
 
@@ -8,9 +8,9 @@
 
 | | |
 |---|---|
-|  |  |
-|  |  |
-|  |  |
+| [./WOS_0.0.1_Beta_Final_Release_x64/VirtualBox_WOS_0.0.1_Beta_Final_07_12_2026_19_23_41.png] | [./WOS_0.0.1_Beta_Final_Release_x64/VirtualBox_WOS_0.0.1_Beta_Final_07_12_2026_19_23_54.png] |
+| [./WOS_0.0.1_Beta_Final_Release_x64/VirtualBox_WOS_0.0.1_Beta_Final_07_12_2026_19_24_16.png] | [./WOS_0.0.1_Beta_Final_Release_x64/VirtualBox_WOS_0.0.1_Beta_Final_07_12_2026_19_24_30.png] |
+| [./WOS_0.0.1_Beta_Final_Release_x64/VirtualBox_WOS_0.0.1_Beta_Final_07_12_2026_19_24_40.png] | [./WOS_0.0.1_Beta_Final_Release_x64/VirtualBox_WOS_0.0.1_Beta_Final_07_12_2026_19_23_36.png] |
 
 ## Özellikler
 
@@ -52,7 +52,7 @@
    ```
 2. Proje klasörüne gidip tek komutla derleyin:
    ```powershell
-   git clone https://github.com/berkingcreator/W-OS.git
+   git clone [https://github.com/berkingcreator/W-OS.git](https://github.com/berkingcreator/W-OS.git)
    cd W-OS\WOS_0.0.1_Beta_Final_Release_x64
    powershell -ExecutionPolicy Bypass -File .\build.ps1
    ```
@@ -67,7 +67,7 @@
    ```
 2. Çekirdeği, `.img` ve `.iso` kalıbını derleyin:
    ```bash
-   git clone https://github.com/berkingcreator/W-OS.git
+   git clone [https://github.com/berkingcreator/W-OS.git](https://github.com/berkingcreator/W-OS.git)
    cd W-OS/WOS_0.0.1_Beta_Final_Release_x64
 
    nasm -f bin boot.asm -o boot.bin
@@ -95,7 +95,7 @@
    ```
 2. Çekirdeği ve `.iso` kalıbını derleyin:
    ```bash
-   git clone https://github.com/berkingcreator/W-OS.git
+   git clone [https://github.com/berkingcreator/W-OS.git](https://github.com/berkingcreator/W-OS.git)
    cd W-OS/WOS_0.0.1_Beta_Final_Release_x64
 
    nasm -f bin boot.asm -o boot.bin
