@@ -6,11 +6,16 @@
 
 ## Ekran Görüntüleri
 
-| | |
-|---|---|
-| [./WOS_0.0.1_Beta_Final_Release_x64/VirtualBox_WOS_0.0.1_Beta_Final_07_12_2026_19_23_41.png] | [./WOS_0.0.1_Beta_Final_Release_x64/VirtualBox_WOS_0.0.1_Beta_Final_07_12_2026_19_23_54.png] |
-| [./WOS_0.0.1_Beta_Final_Release_x64/VirtualBox_WOS_0.0.1_Beta_Final_07_12_2026_19_24_16.png] | [./WOS_0.0.1_Beta_Final_Release_x64/VirtualBox_WOS_0.0.1_Beta_Final_07_12_2026_19_24_30.png] |
-| [./WOS_0.0.1_Beta_Final_Release_x64/VirtualBox_WOS_0.0.1_Beta_Final_07_12_2026_19_24_40.png] | [./WOS_0.0.1_Beta_Final_Release_x64/VirtualBox_WOS_0.0.1_Beta_Final_07_12_2026_19_23_36.png] |
+## Ekran Görüntüleri
+
+<p align="center">
+  <img src="WOS_0.0.1_Beta_Final_Release_x64/VirtualBox_WOS_0.0.1_Beta_Final_07_12_2026_19_23_36.png" width="48%" />
+  <img src="WOS_0.0.1_Beta_Final_Release_x64/VirtualBox_WOS_0.0.1_Beta_Final_07_12_2026_19_23_41.png" width="48%" />
+  <img src="WOS_0.0.1_Beta_Final_Release_x64/VirtualBox_WOS_0.0.1_Beta_Final_07_12_2026_19_23_54.png" width="48%" />
+  <img src="WOS_0.0.1_Beta_Final_Release_x64/VirtualBox_WOS_0.0.1_Beta_Final_07_12_2026_19_24_16.png" width="48%" />
+  <img src="WOS_0.0.1_Beta_Final_Release_x64/VirtualBox_WOS_0.0.1_Beta_Final_07_12_2026_19_24_30.png" width="48%" />
+  <img src="WOS_0.0.1_Beta_Final_Release_x64/VirtualBox_WOS_0.0.1_Beta_Final_07_12_2026_19_24_40.png" width="48%" />
+</p>
 
 ## Özellikler
 
